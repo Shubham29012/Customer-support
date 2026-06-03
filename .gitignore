@@ -28,7 +28,7 @@ build/
 # ── ML model cache (fastembed downloads ~130 MB on first run) ────────────────
 fastembed_cache/
 .fastembed_cache/
-models/
+fastembed_models/
 
 # ── Logs ──────────────────────────────────────────────────────────────────────
 *.log
