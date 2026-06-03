@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.git/
+.pytest_cache/
+tests/
+streamlit_app.py
+requirements-ui.txt
+requirements-dev.txt
+*.md

@@ -1,0 +1,3 @@
+# UI dependencies (Streamlit frontend only — not needed for the backend)
+streamlit>=1.31.0
+requests

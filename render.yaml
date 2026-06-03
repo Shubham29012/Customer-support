@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: customer-support-ai
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT --workers 1
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: MONGO_URI
+        sync: false
+      - key: MONGO_DB_NAME
+        value: customer_support
+      - key: INACTIVITY_TIMEOUT
+        value: "300"
+      - key: MAX_SESSION_MESSAGES
+        value: "16"
+      - key: MAX_CONTEXT_TURNS
+        value: "6"
+      - key: RATE_LIMIT_CHAT
+        value: "10/minute"
+      - key: RATE_LIMIT_VOICE
+        value: "5/minute"

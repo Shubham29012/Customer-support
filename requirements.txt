@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+langgraph>=0.2.0
+langchain-groq
+langchain-core
+motor
+pymongo[srv]
+fastembed
+pydantic-settings
+python-dotenv
+slowapi
+groq
+gTTS
+python-multipart
+firebase-admin
+websockets
